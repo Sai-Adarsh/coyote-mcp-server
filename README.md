@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that enables AppleScript execution on macOS through the `run_applescript` tool.
 
+<a href="https://glama.ai/mcp/servers/@Sai-Adarsh/coyote-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Sai-Adarsh/coyote-mcp-server/badge" alt="Coyote Server MCP server" />
+</a>
+
 ## Quick Start
 
 ```bash
